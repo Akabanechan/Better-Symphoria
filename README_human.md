@@ -2,7 +2,8 @@
 
 ## 功能预览
 
-西芙莉雅露米量谱各状态及切换演示 <img width="720" height="360" alt="量谱循环" src="https://github.com/user-attachments/assets/002c882a-2b74-45f5-8383-2d017f3a50ba" />
+西芙莉雅露米量谱各状态及切换演示 
+<img width="720" height="360" alt="量谱循环" src="https://github.com/user-attachments/assets/002c882a-2b74-45f5-8383-2d017f3a50ba" />
 
 插件使用 WGC 抓取游戏窗口，自动识别BUFF区的风语、风息图标及层数，并实时反映在悬浮窗中。风语转为风息时会自动播放提示音。
 
