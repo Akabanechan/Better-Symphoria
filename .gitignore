@@ -1,0 +1,8 @@
+.deps/
+.cache/
+__pycache__/
+azur_promilia_settings.json
+analysis/
+captures/
+/audio/*
+!/audio/.gitkeep

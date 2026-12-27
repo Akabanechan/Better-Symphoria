@@ -1,0 +1,10 @@
+{
+  "units": [560, 202],
+  "top": 56,
+  "ones": [441.5, 138],
+  "glyph": [54, 51],
+  "spacing": 35,
+  "size": 18,
+  "colors": [[38, 130, 68], [38, 130, 68]],
+  "fan": {"duration": 500, "frames": 30, "width": 300, "height": 258, "columns": 6}
+}

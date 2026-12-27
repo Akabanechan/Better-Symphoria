@@ -1,0 +1,2 @@
+# Install into .deps with --no-deps; existing runtime supplies NumPy/OpenCV.
+windows-capture==2.0.1
